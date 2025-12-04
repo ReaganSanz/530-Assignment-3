@@ -1,6 +1,7 @@
 float dotprod(float x[], float y[], int n)
 {
     int i;
+    // ae4: different sum variables instead of 1
     float sum1 = 0.0;
     float sum2 = 0.0;
     float sum3 = 0.0;
@@ -18,6 +19,8 @@ float dotprod(float x[], float y[], int n)
     for(; i< n; i++){
         sum1 = sum1 + x[i] * y[i];
     }
+
+    // Calc total sum
     totalSum = sum1 + sum2 + sum3 + sum4;
     return totalSum;
 }

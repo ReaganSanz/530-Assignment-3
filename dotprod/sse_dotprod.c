@@ -19,10 +19,9 @@ float dotprod(float x[], float y[], int n)
    }
 
    // convert to float array and then add all sums
-   float floatSum[4];//__attribute__((aligned(16))); // must be aligned on 16 byte boundary for storing
+   float floatSum[4];
    _mm_store_ps(floatSum, sum);
 
-  // printf("Here 3");
    // sum all 4 totals
    float totalSum = floatSum[0] + floatSum[1] + floatSum[2] + floatSum[3];
    return totalSum;
